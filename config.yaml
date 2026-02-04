@@ -1,0 +1,28 @@
+# LinkedIn CLI Configuration
+
+# OAuth settings
+oauth:
+  redirect_uri: "http://localhost:8000/callback"
+  scopes:
+    - openid
+    - profile
+    - w_member_social
+
+# LinkedIn API endpoints
+api:
+  authorization_url: "https://www.linkedin.com/oauth/v2/authorization"
+  token_url: "https://www.linkedin.com/oauth/v2/accessToken"
+  userinfo_url: "https://api.linkedin.com/v2/userinfo"
+  api_base: "https://api.linkedin.com"
+  api_version: "202509"
+
+# Content settings
+content:
+  drafts_dir: "content/drafts"
+  published_dir: "content/published"
+  images_dir: "content/images"
+  max_text_length: 3000
+
+# Post defaults
+defaults:
+  visibility: "PUBLIC"  # PUBLIC or CONNECTIONS
